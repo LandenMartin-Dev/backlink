@@ -1,0 +1,2 @@
+# backlink runtime dependencies
+PyYAML>=6.0,<7.0
